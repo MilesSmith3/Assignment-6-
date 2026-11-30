@@ -40,7 +40,6 @@ class HashTable:
         return None
 
     def remove(self, key):
-             def remove(self, key):
         bucket = self.backing_store[self._hash(key)]
         for i in range(len(bucket)):
             if bucket[i][0] == key:
